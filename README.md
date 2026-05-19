@@ -17,11 +17,17 @@ series to a multivariate, time-dependent framework that can evaluate both short-
 and longer-run relationships among production costs, consumer prices, inventories, and
 employment.
 
-If producer prices, consumer prices, employment, and inventory measures share long-run
-relationships, this suggests that pricing changes are structurally linked to costs and labor
-conditions. Alternatively, if such long-run ties are weak or absent, it would indicate that apparel
-prices may be set more independently based on factors such as branding or strategic inventory
-management. This directly aligns with the broader motivation behind the research question: to
-move beyond industry narratives about sustainability, labor costs, and fairness, and instead
-provide clear insights into how pricing strategies and economic pressures actually operate in U.S.
-fashion markets.
+## Conclusions
+The system is therefore best understood as one in which pricing is highly insulated, while employment and production 
+adjust to downstream retail conditions. 
+
+Ultimately, this study suggests that narratives framing high apparel prices as unavoidable
+consequences of rising production or labor costs are not strongly supported by the historical data.
+Instead, the pricing behavior of the U.S. fashion industry appears to be shaped largely by retail-
+sector strategies, market positioning, and inventory management—factors that reflect company
+decisions rather than unavoidable economic or ethical constraints. For consumers, workers,
+and founders, this means that understanding the fashion economy requires looking not only at
+costs but at how retailers manage their messaging and supply. For a sector often presented as
+tightly linked to ethical or sustainability-related cost structures, these findings provide a more
+nuanced empirical view of how prices actually form and areas where companies could be more
+honest, compassionate, and environmentally conscious while still turning a profit.
